@@ -195,7 +195,7 @@ After the fixes, the **full onto-query regression suite passes 348/348**, and al
 E:\ontodb\target\release\ontodb-server.exe --data-dir <DATA> --http 127.0.0.1:7912 --index-storage-mode disk
 
 # Live test suite (31 assertions)
-python E:\semmesh\tmp-gate\test_ai_ready.py
+python E:\ontodb\tmp-gate\test_ai_ready.py
 
 # Regression suite (348 tests)
 cargo test -p onto-query --lib
